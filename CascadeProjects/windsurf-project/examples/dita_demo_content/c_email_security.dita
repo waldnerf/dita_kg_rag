@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA Concept//EN" "concept.dtd">
+<concept id="c_email_security">
+  <title>Email Security Features</title>
+  <shortdesc>Overview of security features available in Thunderbird to protect your email communications.</shortdesc>
+  <conbody>
+    <section>
+      <title>Encryption Support</title>
+      <p>Thunderbird provides comprehensive encryption support through:</p>
+      <ul>
+        <li><b>PGP/GPG Integration</b> - OpenPGP support for end-to-end encryption of email content and attachments</li>
+        <li><b>S/MIME Support</b> - Secure/Multipurpose Internet Mail Extensions for certificate-based encryption</li>
+        <li><b>Digital Signatures</b> - Verify the authenticity and integrity of received messages</li>
+        <li><b>Key Management</b> - Built-in keyring management for encryption keys and certificates</li>
+      </ul>
+    </section>
+    <section>
+      <title>Phishing Protection</title>
+      <p>Built-in phishing detection helps protect against malicious emails through:</p>
+      <ul>
+        <li>URL analysis to detect suspicious links</li>
+        <li>Domain verification for email senders</li>
+        <li>Warning messages for potentially fraudulent content</li>
+        <li>Integration with browser-based phishing protection services</li>
+      </ul>
+    </section>
+    <section>
+      <title>Junk Mail Filtering</title>
+      <p>Advanced junk mail filtering capabilities include:</p>
+      <ul>
+        <li><b>Adaptive Filtering</b> - Learns from your actions to improve spam detection</li>
+        <li><b>Bayesian Analysis</b> - Statistical analysis to identify spam patterns</li>
+        <li><b>Blacklist/Whitelist</b> - Manual control over allowed and blocked senders</li>
+        <li><b>Server-side Filtering</b> - Integration with ISP spam filters</li>
+      </ul>
+    </section>
+    <section>
+      <title>Privacy Features</title>
+      <p>Thunderbird includes several privacy-enhancing features:</p>
+      <ul>
+        <li><b>Remote Content Blocking</b> - Prevents tracking pixels in emails</li>
+        <li><b>JavaScript Disabling</b> - Blocks malicious scripts in email content</li>
+        <li><b>Cookie Management</b> - Controls email-based cookies</li>
+        <li><b>Privacy Mode</b> - Additional protection against tracking</li>
+      </ul>
+    </section>
+    <section>
+      <title>Security Settings</title>
+      <p>Security can be configured through Tools > Options > Security, where you can:</p>
+      <ul>
+        <li>Enable/disable phishing protection</li>
+        <li>Configure junk mail settings</li>
+        <li>Manage passwords and certificates</li>
+        <li>Set up encryption preferences</li>
+      </ul>
+    </section>
+  </conbody>
+</concept>

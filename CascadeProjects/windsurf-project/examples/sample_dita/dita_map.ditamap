@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE map PUBLIC "-//OASIS//DTD DITA Map//EN" "map.dtd">
+<map id="dita_authoring_guide">
+  <title>DITA Authoring Guide</title>
+  
+  <topicref href="getting_started.dita" navtitle="Getting Started" type="topic"/>
+  
+  <topicref href="creating_tasks.dita" navtitle="Creating Tasks" type="task"/>
+  
+  <reltable>
+    <title>Related Topics</title>
+    <relrow>
+      <relcell>
+        <topicref href="getting_started.dita" navtitle="Getting Started"/>
+      </relcell>
+      <relcell>
+        <topicref href="creating_tasks.dita" navtitle="Creating Tasks"/>
+      </relcell>
+    </relrow>
+  </reltable>
+</map>

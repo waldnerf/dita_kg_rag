@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE topic PUBLIC "-//OASIS//DTD DITA Topic//EN" "topic.dtd">
+<topic id="getting_started">
+  <title>Getting Started with DITA</title>
+  <shortdesc>This topic provides an introduction to the Darwin Information Typing Architecture (DITA) and its key concepts.</shortdesc>
+  <body>
+    <section id="overview">
+      <title>Overview</title>
+      <p>DITA is an XML-based architecture for authoring, producing, and delivering technical information. It provides a structured approach to creating content that can be easily reused and repurposed across different outputs.</p>
+    </section>
+    
+    <section id="key_concepts">
+      <title>Key Concepts</title>
+      <p>DITA is built around several key concepts:</p>
+      <ul>
+        <li><b>Topics</b> - The fundamental units of content in DITA</li>
+        <li><b>Maps</b> - Containers that organize topics into hierarchies</li>
+        <li><b>Specialization</b> - The ability to create new information types based on existing ones</li>
+        <li><b>Reuse</b> - Mechanisms for using content in multiple contexts</li>
+      </ul>
+    </section>
+    
+    <section id="benefits">
+      <title>Benefits of DITA</title>
+      <p>Using DITA provides several advantages for technical communication:</p>
+      <ul>
+        <li>Improved content consistency</li>
+        <li>Better content reuse and single-sourcing</li>
+        <li>Easier translation and localization</li>
+        <li>Automated publishing to multiple formats</li>
+        <li>Enhanced search and navigation</li>
+      </ul>
+    </section>
+  </body>
+  
+  <topic id="dita_topics">
+    <title>DITA Topics</title>
+    <body>
+      <p>DITA topics are the basic building blocks of content. Each topic focuses on a single subject and is designed to be self-contained.</p>
+      <p>There are three basic topic types in DITA:</p>
+      <ul>
+        <li><b>Concept</b> - Provides background information and definitions</li>
+        <li><b>Task</b> - Contains step-by-step instructions</li>
+        <li><b>Reference</b> - Presents reference material like specifications</li>
+      </ul>
+    </body>
+  </topic>
+</topic>

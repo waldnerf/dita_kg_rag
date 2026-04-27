@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA Concept//EN" "concept.dtd">
+<concept id="c_architecture_overview">
+  <title>Architecture Overview</title>
+  <shortdesc>Overview of Thunderbird's software architecture and components.</shortdesc>
+  <conbody>
+    <section>
+      <title>Core Components</title>
+      <p>Thunderbird consists of several core components that work together to provide a complete email client experience:</p>
+      <ul>
+        <li>Mail Client Core - Handles message composition, sending, and receiving</li>
+        <li>Address Book - Manages contact information and address books</li>
+        <li>Calendar Integration - Lightning calendar extension integration</li>
+        <li>Extension System - Framework for add-ons and themes</li>
+        <li>Security Module - Handles encryption, digital signatures, and phishing protection</li>
+      </ul>
+    </section>
+    <section>
+      <title>Extension System</title>
+      <p>The extension system allows third-party developers to add functionality to Thunderbird through a robust API. Extensions can modify the user interface, add new features, and integrate with external services.</p>
+    </section>
+    <section>
+      <title>Data Storage</title>
+      <p>Thunderbird uses SQLite databases for storing messages, address books, and configuration data. This provides efficient searching and reliable data management.</p>
+    </section>
+    <section>
+      <title>Protocol Support</title>
+      <p>Built-in support for multiple email protocols including IMAP, POP3, SMTP, and Exchange Web Services. Also supports news feeds (RSS/Atom) and newsgroups (NNTP).</p>
+    </section>
+  </conbody>
+</concept>

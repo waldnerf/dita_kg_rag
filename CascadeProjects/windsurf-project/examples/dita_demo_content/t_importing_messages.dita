@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE task PUBLIC "-//OASIS//DTD DITA Task//EN" "task.dtd">
+<task id="t_importing_messages">
+  <title>Importing Messages from Other Clients</title>
+  <shortdesc>How to import email messages from other email clients into Thunderbird.</shortdesc>
+  <taskbody>
+    <prereq>
+      <p>Before importing, ensure you have access to your previous email client's data files and that Thunderbird is installed on your computer.</p>
+    </prereq>
+    <steps>
+      <step>
+        <cmd>Open Import Wizard</cmd>
+        <info>Go to Tools > Import to open the import wizard. This wizard guides you through the import process step by step.</info>
+      </step>
+      <step>
+        <cmd>Select Import Type</cmd>
+        <info>Choose the type of data you want to import. Options include:</info>
+        <choices>
+          <choice>Mail - Import email messages and folders</choice>
+          <choice>Address Books - Import contact information</choice>
+          <choice>Settings - Import configuration settings</choice>
+          <choice>Filters - Import message filtering rules</choice>
+        </choices>
+      </step>
+      <step>
+        <cmd>Choose Source Application</cmd>
+        <info>Select the email client you want to import from. Thunderbird supports importing from:</info>
+        <choices>
+          <choice>Microsoft Outlook</choice>
+          <choice>Outlook Express</choice>
+          <choice>Eudora</choice>
+          <choice>Generic mbox files</choice>
+        </choices>
+      </step>
+      <step>
+        <cmd>Locate Data Files</cmd>
+        <info>Browse to the location where your previous email client stores its data files. The wizard will help you identify the correct location.</info>
+      </step>
+      <step>
+        <cmd>Select Import Options</cmd>
+        <info>Choose specific folders or data to import. You can select individual folders or import all data.</info>
+      </step>
+      <step>
+        <cmd>Start Import Process</cmd>
+        <info>Click Import to begin transferring your data. The process may take several minutes depending on the amount of data.</info>
+      </step>
+      <step>
+        <cmd>Verify Import Results</cmd>
+        <info>After import completes, verify that all your messages, folders, and contacts have been transferred correctly.</info>
+      </step>
+    </steps>
+    <result>
+      <p>Your messages and settings will be imported into Thunderbird. Imported messages will appear in separate folders under Local Folders.</p>
+    </result>
+    <postreq>
+      <p>After importing, consider the following:</p>
+      <ul>
+        <li>Reorganize imported folders into your preferred structure</li>
+        <li>Update message filters to work with Thunderbird's filtering system</li>
+        <li>Verify account settings for any imported email accounts</li>
+        <li>Set up signatures and other personalization options</li>
+      </ul>
+    </postreq>
+  </taskbody>
+</task>

@@ -1,0 +1,108 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE reference PUBLIC "-//OASIS//DTD DITA Reference//EN" "reference.dtd">
+<reference id="r_keyboard_shortcuts">
+  <title>Keyboard Shortcuts Reference</title>
+  <shortdesc>Comprehensive list of keyboard shortcuts available in Thunderbird.</shortdesc>
+  <refbody>
+    <section>
+      <title>Mail Navigation and Management</title>
+      <dl>
+        <dlentry>
+          <dt>Ctrl+N</dt>
+          <dd>Create new message</dd>
+        </dlentry>
+        <dlentry>
+          <dt>Ctrl+R</dt>
+          <dd>Reply to message</dd>
+        </dlentry>
+        <dlentry>
+          <dt>Ctrl+Shift+R</dt>
+          <dd>Reply all to message</dd>
+        </dlentry>
+        <dlentry>
+          <dt>Ctrl+L</dt>
+          <dd>Forward message</dd>
+        </dlentry>
+        <dlentry>
+          <dt>Ctrl+Enter</dt>
+          <dd>Send message</dd>
+        </dlentry>
+        <dlentry>
+          <dt>Delete</dt>
+          <dd>Delete selected message</dd>
+        </dlentry>
+        <dlentry>
+          <dt>Ctrl+Z</dt>
+          <dd>Undo last action</dd>
+        </dlentry>
+      </dl>
+    </section>
+    <section>
+      <title>Folder Operations</title>
+      <dl>
+        <dlentry>
+          <dt>Ctrl+Shift+F</dt>
+          <dd>Search messages</dd>
+        </dlentry>
+        <dlentry>
+          <dt>Ctrl+Shift+T</dt>
+          <dd>Get new messages</dd>
+        </dlentry>
+        <dlentry>
+          <dt>Ctrl+Shift+N</dt>
+          <dd>New folder</dd>
+        </dlentry>
+        <dlentry>
+          <dt>F5</dt>
+          <dd>Refresh message list</dd>
+        </dlentry>
+      </dl>
+    </section>
+    <section>
+      <title>Message Reading and Composition</title>
+      <dl>
+        <dlentry>
+          <dt>Space</dt>
+          <dd>Page down in message</dd>
+        </dlentry>
+        <dlentry>
+          <dt>Shift+Space</dt>
+          <dd>Page up in message</dd>
+        </dlentry>
+        <dlentry>
+          <dt>Ctrl+A</dt>
+          <dd>Select all text</dd>
+        </dlentry>
+        <dlentry>
+          <dt>Ctrl+B</dt>
+          <dd>Bold text</dd>
+        </dlentry>
+        <dlentry>
+          <dt>Ctrl+I</dt>
+          <dd>Italic text</dd>
+        </dlentry>
+      </dl>
+    </section>
+    <section>
+      <title>Window and Tab Management</title>
+      <dl>
+        <dlentry>
+          <dt>Ctrl+W</dt>
+          <dd>Close current window/tab</dd>
+        </dlentry>
+        <dlentry>
+          <dt>Ctrl+T</dt>
+          <dd>New tab</dd>
+        </dlentry>
+        <dlentry>
+          <dt>Ctrl+Tab</dt>
+          <dd>Switch to next tab</dd>
+        </dlentry>
+        <dlentry>
+          <dt>Ctrl+Shift+Tab</dt>
+          <dd>Switch to previous tab</dd>
+        </dlentry>
+      </dl>
+    </section>
+  </refbody>
+</reference>

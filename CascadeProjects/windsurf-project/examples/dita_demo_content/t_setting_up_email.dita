@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE task PUBLIC "-//OASIS//DTD DITA Task//EN" "task.dtd">
+<task id="t_setting_up_email">
+  <title>Setting Up Email Account</title>
+  <shortdesc>Instructions for configuring an email account in Thunderbird.</shortdesc>
+  <taskbody>
+    <prereq>
+      <p>Before setting up your email account, ensure you have:</p>
+      <ul>
+        <li>Your email address and password</li>
+        <li>Information about your email provider's server settings (if automatic setup fails)</li>
+        <li>Thunderbird installed on your computer</li>
+      </ul>
+    </prereq>
+    <steps>
+      <step>
+        <cmd>Open Thunderbird</cmd>
+        <info>Launch the Thunderbird application from your desktop or applications folder. If this is your first time, the account setup wizard will automatically start.</info>
+      </step>
+      <step>
+        <cmd>Start Account Setup</cmd>
+        <info>If the wizard doesn't start automatically, go to File > New > Existing Mail Account to begin the setup process.</info>
+      </step>
+      <step>
+        <cmd>Enter Your Name</cmd>
+        <info>Type your name as you want it to appear in outgoing messages. This is the name recipients will see when they receive your emails.</info>
+      </step>
+      <step>
+        <cmd>Enter Email Address</cmd>
+        <info>Type your complete email address (e.g., user@example.com). Thunderbird will use this to determine the correct server settings.</info>
+      </step>
+      <step>
+        <cmd>Enter Password</cmd>
+        <info>Type your email account password. Thunderbird will test this during setup to ensure it works correctly.</info>
+      </step>
+      <step>
+        <cmd>Click Continue</cmd>
+        <info>Thunderbird will attempt to automatically detect your email provider's server settings.</info>
+      </step>
+      <step>
+        <cmd>Verify Configuration</cmd>
+        <info>Review the detected settings. If correct, click Done. If incorrect, click Manual Config to enter settings manually.</info>
+      </step>
+      <step>
+        <cmd>Complete Setup</cmd>
+        <info>Thunderbird will test the connection and download your messages. The setup process is now complete.</info>
+      </step>
+    </steps>
+    <result>
+      <p>Your email account is now configured in Thunderbird. You can send and receive emails, and your messages will be synchronized with the server.</p>
+    </result>
+    <postreq>
+      <p>After setup, consider configuring additional settings such as:</p>
+      <ul>
+        <li>Signature settings</li>
+        <li>Message filtering rules</li>
+        <li>Junk mail controls</li>
+        <li>Folder synchronization options</li>
+      </ul>
+    </postreq>
+  </taskbody>
+</task>

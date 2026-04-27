@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA Concept//EN" "concept.dtd">
+<concept id="c_FAQ">
+  <title>Frequently Asked Questions</title>
+  <shortdesc>Common questions and answers about Thunderbird email client.</shortdesc>
+  <conbody>
+    <section>
+      <title>General Questions</title>
+      <p>Thunderbird is a free, open-source email client developed by Mozilla. It provides a comprehensive solution for managing email, news feeds, chat, and newsgroups.</p>
+    </section>
+    <section>
+      <title>Installation</title>
+      <p>Thunderbird can be installed on Windows, macOS, and Linux operating systems. The installation process is straightforward and typically takes less than 5 minutes.</p>
+    </section>
+    <section>
+      <title>Account Setup</title>
+      <p>Setting up email accounts in Thunderbird is simplified with automatic configuration for most major email providers including Gmail, Outlook, and Yahoo Mail.</p>
+    </section>
+  </conbody>
+</concept>

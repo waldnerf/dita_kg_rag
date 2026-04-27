@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE task PUBLIC "-//OASIS//DTD DITA Task//EN" "task.dtd">
+<task id="creating_tasks">
+  <title>Creating DITA Tasks</title>
+  <shortdesc>This task topic explains how to create effective DITA task topics with proper structure and best practices.</shortdesc>
+  
+  <prolog>
+    <metadata>
+      <keywords>
+        <keyword>DITA tasks</keyword>
+        <keyword>task topics</keyword>
+        <keyword>procedures</keyword>
+        <keyword>step-by-step</keyword>
+      </keywords>
+      <audience type="technical writers"/>
+      <prodinfo prodname="DITA Authoring Guide"/>
+    </metadata>
+  </prolog>
+  
+  <taskbody>
+    <prereq>
+      <p>Before creating DITA tasks, you should have:</p>
+      <ul>
+        <li>Basic understanding of XML structure</li>
+        <li>DITA editor or XML authoring tool</li>
+        <li>Clear understanding of the procedure you want to document</li>
+      </ul>
+    </prereq>
+    
+    <steps>
+      <step>
+        <cmd>Plan your task structure</cmd>
+        <info>Break down the procedure into logical, sequential steps. Each step should represent a single action that the user needs to perform.</info>
+      </step>
+      
+      <step>
+        <cmd>Create the task XML structure</cmd>
+        <info>Start with the basic task template:</info>
+        <info>
+          <codeblock>&lt;task id="task_id"&gt;
+  &lt;title&gt;Task Title&lt;/title&gt;
+  &lt;taskbody&gt;
+    &lt;steps&gt;
+      &lt;step&gt;&lt;cmd&gt;Step 1&lt;/cmd&gt;&lt;/step&gt;
+    &lt;/steps&gt;
+  &lt;/taskbody&gt;
+&lt;/task&gt;</codeblock>
+        </info>
+      </step>
+      
+      <step>
+        <cmd>Write clear step commands</cmd>
+        <info>Each step should begin with a clear, imperative command that tells the user exactly what to do. Use active voice and specific action verbs.</info>
+      </step>
+      
+      <step>
+        <cmd>Add supporting information</cmd>
+        <info>Use the &lt;info&gt; element to provide additional context, examples, or explanations for each step. Keep this information concise and relevant.</info>
+      </step>
+      
+      <step>
+        <cmd>Include prerequisites and results</cmd>
+        <info>Add &lt;prereq&gt; section to list what users need before starting, and &lt;result&gt; section to describe the expected outcome.</info>
+      </step>
+      
+      <step>
+        <cmd>Review and test your task</cmd>
+        <info>Have someone follow your instructions exactly as written to ensure they are clear, complete, and accurate.</info>
+      </step>
+    </steps>
+    
+    <result>
+      <p>When completed, you will have a well-structured DITA task topic that provides clear, step-by-step instructions for users to follow.</p>
+    </result>
+    
+    <example>
+      <title>Example Task Structure</title>
+      <p>Here's a simple example of a completed task:</p>
+      <codeblock>&lt;task id="save_document"&gt;
+  &lt;title&gt;Save a Document&lt;/title&gt;
+  &lt;taskbody&gt;
+    &lt;steps&gt;
+      &lt;step&gt;
+        &lt;cmd&gt;Click File menu&lt;/cmd&gt;
+      &lt;/step&gt;
+      &lt;step&gt;
+        &lt;cmd&gt;Select Save option&lt;/cmd&gt;
+      &lt;/step&gt;
+      &lt;step&gt;
+        &lt;cmd&gt;Choose save location and filename&lt;/cmd&gt;
+      &lt;/step&gt;
+    &lt;/steps&gt;
+  &lt;/taskbody&gt;
+&lt;/task&gt;</codeblock>
+    </example>
+  </taskbody>
+</task>

@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE map PUBLIC "-//OASIS//DTD DITA Map//EN" "map.dtd">
+<map id="User_Guide_resonly_all_topics">
+  <title>Thunderbird User Guide</title>
+  
+  <topicref href="c_FAQ.dita" navtitle="Frequently Asked Questions" type="concept"/>
+  <topicref href="c_architecture_overview.dita" navtitle="Architecture Overview" type="concept"/>
+  <topicref href="t_setting_up_email.dita" navtitle="Setting Up Email Account" type="task"/>
+  <topicref href="r_keyboard_shortcuts.dita" navtitle="Keyboard Shortcuts Reference" type="reference"/>
+  <topicref href="c_email_security.dita" navtitle="Email Security Features" type="concept"/>
+  <topicref href="t_importing_messages.dita" navtitle="Importing Messages" type="task"/>
+  
+  <reltable>
+    <title>Related Topics</title>
+    <relrow>
+      <relcell>
+        <topicref href="c_FAQ.dita" navtitle="FAQ"/>
+      </relcell>
+      <relcell>
+        <topicref href="t_setting_up_email.dita" navtitle="Setting Up Email"/>
+      </relcell>
+    </relrow>
+    <relrow>
+      <relcell>
+        <topicref href="c_architecture_overview.dita" navtitle="Architecture"/>
+      </relcell>
+      <relcell>
+        <topicref href="c_email_security.dita" navtitle="Security"/>
+      </relcell>
+    </relrow>
+    <relrow>
+      <relcell>
+        <topicref href="t_setting_up_email.dita" navtitle="Email Setup"/>
+      </relcell>
+      <relcell>
+        <topicref href="t_importing_messages.dita" navtitle="Importing Messages"/>
+      </relcell>
+    </relrow>
+  </reltable>
+</map>
